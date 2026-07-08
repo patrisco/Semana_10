@@ -1,0 +1,11 @@
+Las dos tareas que haría primero son:
+- Registrar una incidencia desde la solución comunitaria.
+- Recibir una alerta en Telegram al crear un nuevo reporte.
+
+¿Por qué son las más importantes?
+Porque son la base del proceso: sin registro no hay evidencia y sin alerta no hay seguimiento oportuno.
+
+Definición simple de terminado:
+- La funcionalidad funciona correctamente.
+- Se probó con un caso de ejemplo.
+- Quedó registrada en Git y documentada.
